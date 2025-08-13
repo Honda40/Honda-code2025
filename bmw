@@ -1,0 +1,12 @@
+Now that we are done developing, we want to create a version or we want to move our file to the local repository by running =
+
+	git commit -m "1st commit"
+
+	The above command when run will say "identity unknown". Therefore, we need to run the below commands for identity verification when we are running our first commit.
+
+		git config --global user.email "you@example.com"
+
+		then run 
+
+			git config --global user.name "Augustine"
+
